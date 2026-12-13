@@ -18,3 +18,4 @@ Repackaged *.DYN into a .PAK thereby allowing us more control over what the game
 Removed EMS dependancies.
 Compared what actual cheap game engine tricks are actually valid for this game. Ultimately determined that supplementing our improved graphics engine while maintaining the original elements was the best of both worlds and allows a AOTP user to note both the original game elements while appreciating the enhancements. 
 created a ruleset that whatever graphic element was changed only resulted in what the player sees and never alters how the game plays - as doing so would ruin the homage of what AOTP was.
+created new explosions, smoke, and clouds.

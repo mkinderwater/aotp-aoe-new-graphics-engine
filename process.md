@@ -6,6 +6,7 @@ examine how dynamic created their flight world.
 map controls to flight.
 map flight to camera.
 create digital interpreter of planes - ignore names, simply recreate based on known in-game data and that in the manual.
+python plane volumizer based on DYN files tested.
 the manual contains many typo's.
 create modern opengl display engine.
 find out what in-game data holds up modern graphics.

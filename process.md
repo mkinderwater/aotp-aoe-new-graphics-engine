@@ -1,0 +1,15 @@
+create .dyn parser
+examine how dynamic created their flight world.
+map controls to flight.
+map flight to camera.
+create digital interpreter of planes - ignore names, simply recreate based on known in-game data and that in the manual.
+the manual contains many typo's.
+create modern opengl display engine.
+find out what in-game data holds up modern graphics.
+created volumetric reconstruction so the original game elements are not lost and we do not have to create every "plane"; we can do this dynamically.
+researched cheap game engine tricks for various flight elements (eg: distance, altitude, weather, reflections, lighting, etc.) - too many to remember accurately, but it was a lot.
+assimilated AP, INTRO, and PS across 3 variants (disk, cd, and greatest hits version)
+removed AP, INTRO, PS dependancies.
+Repackaged *.DYN into a .PAK thereby allowing us more control over what the game engine can see.
+Removed EMS dependancies.
+Compared what actual cheap game engine tricks are actually valid for this game.

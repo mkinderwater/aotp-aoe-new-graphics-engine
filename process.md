@@ -24,3 +24,4 @@ reviewed commentary around https://github.com/kylofon/acesofthepacific-enhanced;
 created a new / updated free flight sim based on a single plan with to date discoveries. this allows the user to plan in a modern world and test improvements before connecting to the old game.
 added Hollywood to guns - it's the purpose of the game!
 planes need to be fat. adjust volume perception.
+plug the check of out bullets, explosions, and everything else guns. It's a shooter. This is the best part of the game.

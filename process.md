@@ -16,4 +16,4 @@ assimilated AP, INTRO, and PS across 3 variants (disk, cd, and greatest hits ver
 removed AP, INTRO, PS dependancies.
 Repackaged *.DYN into a .PAK thereby allowing us more control over what the game engine can see.
 Removed EMS dependancies.
-Compared what actual cheap game engine tricks are actually valid for this game.
+Compared what actual cheap game engine tricks are actually valid for this game. Ultimately determined that supplementing our improved graphics engine while maintaining the original elements was the best of both worlds and allows a AOTP user to note both the original game elements while appreciating the enhancements. 

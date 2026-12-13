@@ -20,4 +20,4 @@ Compared what actual cheap game engine tricks are actually valid for this game. 
 created a ruleset that whatever graphic element was changed only resulted in what the player sees and never alters how the game plays - as doing so would ruin the homage of what AOTP was.
 created new explosions, smoke, and clouds.
 special attention for prop function and visual redesign based on in-game events - we can't have a static circle animation.
-reviewed commentary around https://github.com/kylofon/acesofthepacific-enhanced; many voices wanted different HUD, gamepad support etc., these elements were not in the original game; support for those aspects is a port not a graphics engine update.
+reviewed commentary around https://github.com/kylofon/acesofthepacific-enhanced; many voices wanted different HUD, gamepad support etc., these elements were not in the original game; support for those aspects is a modified port not a graphics engine update.

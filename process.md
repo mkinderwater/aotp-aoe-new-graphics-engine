@@ -1,7 +1,7 @@
 create .dyn parser
 spent way to much time trying to reverse engineer the game and how it worked then found this: https://github.com/kylofon/acesofthepacific-enhanced
 felt very stupid, but checked my findings against https://github.com/kylofon/acesofthepacific-enhanced. they were nearly the same
-Ditched my almost complete effort for https://github.com/kylofon/acesofthepacific-enhanced
+Ditched my almost complete effort for https://github.com/kylofon/acesofthepacific-enhanced; no need to create what is already working and well received.
 examine how dynamic created their flight world.
 map controls to flight.
 map flight to camera.

@@ -25,3 +25,21 @@ created a new / updated free flight sim based on a single plan with to date disc
 added Hollywood to guns - it's the purpose of the game!
 planes need to be fat. adjust volume perception.
 plug the check of out bullets, explosions, and everything else guns. It's a shooter. This is the best part of the game.
+
+starting integration to base game.
+
+Maximum presentation	Connected
+Ship wakes	Connected
+Historical terrain	Connected
+Runway textures	Connected
+Coastal reefs and surf	Initial connection
+Vegetation and infrastructure	Next
+Aircraft self-shadowing	Pending
+Ground and carrier deck shadows	Pending
+Touchdown effects	Pending
+Contrails and vortices	Pending
+Oil leaks and overheating	Pending
+Modern cockpit instruments	Pending
+Instrument illumination	Pending
+Pilot vibration and inertia	Pending
+Modern cinematic replay	Pending
